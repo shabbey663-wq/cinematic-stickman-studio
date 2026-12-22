@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+renders/
+exports/
+*.blend1
+previews/phase15/
+previews/report.json

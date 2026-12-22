@@ -1,0 +1,60 @@
+CINEMATIC STICKMAN STUDIO - PHASE 1.5 RENDER REPORT
+Date: 2026-12-21 (PKT)
+Status: visual quality upgrade for approval. 5-second animation NOT started.
+
+BACKUP
+- Versioned backup before modifications: exports/CinematicStickmanStudio_pre_phase15_backup.zip (9.5 MB)
+- Previous project, rig, story JSON, render_story.py, cached backgrounds preserved. Nothing deleted.
+
+METHOD (actual)
+- Character: new reusable engine/character_v2.py (pycairo vector, configurable params).
+  6 dedicated views, 12 expressions, lighting response presets
+  (vault_warm / lobby_warm / night_cool / neutral), detailed gentleman + navy suits,
+  limbs ~27% thinner than V1, angled footwear, holding hand poses.
+- Environments: real Blender 5.2.4 Cycles CPU scenes (blender_scenes/phase15_scenes.py),
+  procedural material library (materials/material_library.py: gold, brass, steel,
+  painted metal, glass, concrete, brick, wood, marble, fabric, leather, paper,
+  asphalt, grass + stone tile / wall / emissive). Editable .blend saved per scene:
+  blender_scenes/phase15/bank_interior_v2.blend (325 objects)
+  blender_scenes/phase15/bank_vault_v2.blend (398 objects)
+  blender_scenes/phase15/bank_exterior_v2.blend (552 objects)
+- Cached plates composited with Character V2 in Python (engine/composite_v2.py).
+  No Cycles per animation frame. No subtitles on test images.
+- Downloads: 0 bytes. No CC0/external assets used; everything procedural/original.
+  asset_licenses.json unchanged (empty asset list).
+
+ACTUAL RENDER TIMES (measured, this VM: 4 cores, no GPU)
+- Character sheets (01+02+03 first render): 2.3 s total. Turnaround alone re-measured: 0.22 s.
+- Bank interior plate V1 540x960, 16 samples: 112 s. Final plate 720x1280, 24 samples: 264 s (4m24s).
+- Bank vault plate V1 540x960, 16 samples: 82 s. Final plate 720x1280, 24 samples: 161 s (2m41s).
+- Bank exterior plate V1 540x960, 16 samples: 70 s. Final plate 720x1280, 24 samples: 133 s (2m13s).
+- Character composite over cached plate: 0.5-0.8 s per frame (interior measured 0.68 s).
+- Peak RSS for sheet+composite Python process: 27.8 MB (measured).
+- Blender peak memory: not separately measured this phase (not invented).
+
+DELIVERABLES + HONEST RATINGS (vs Ricks Clips reference quality)
+01_character_comparison.png  7/10   V1 vs V2 side by side.
+02_character_turnaround.png  6.5/10 6 views, real feature placement, not squeeze.
+03_expression_sheet.png      7/10   12 expressions.
+04_bank_interior_v2.png      7/10   Real Blender lobby, warm light characters.
+05_bank_vault_v2.png         7/10   3D vault/shelves/gold/table, hand on gold bar.
+06_bank_exterior_v2.png      7/10   Genuine three-quarter street, night lighting.
+07_render_report.txt         this file.
+08_CinematicStickmanStudio_V2.zip  editable source + assets + stories + docs.
+Intermediate versions (v1/v2) kept in previews/phase15/ and sent to 'Send images here'.
+
+KNOWN LIMITATIONS (honest)
+- Character is still 2D vector over 3D plates; it does not fully match Blender
+  shading, so integration is improved but not Ricks Clips quality yet.
+- Interior palette is still beige/pale; marble floor stains look dirty.
+- Vault shelves are cropped at frame edges; ceiling is empty; floor is plain.
+- Exterior parked car and shop signs are cropped; trees are lollipop-shaped.
+- 3/4 character views differ only modestly from front; profile head is still round.
+- Mouth is small under the moustache; some expressions are close to each other.
+- Animation engine, IK/foot-lock, full character roster, other locations,
+  audio/subtitles, mobile HTML interface: NOT implemented in this phase.
+- New background plates cost ~2-4.5 minutes each at 720x1280 on this VM;
+  cached compositing stays under 1 s. That is the current ceiling without GPU.
+
+NEXT STEP
+Wait for Zayn's visual approval. Do NOT start the 5-second animation until approved.

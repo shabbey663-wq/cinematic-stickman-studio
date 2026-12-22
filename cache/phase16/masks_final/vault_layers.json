@@ -1,0 +1,31 @@
+{
+  "clean_plate": "cache/phase16/vault_clean_plate.png",
+  "gold_center": [
+    560.16,
+    780.8
+  ],
+  "hand": [
+    518.16,
+    770.8
+  ],
+  "layer_order": [
+    "clean_bg",
+    "character_hand_back",
+    "gold_movable",
+    "hand_front_fingers",
+    "table_fg",
+    "glow_vignette"
+  ],
+  "masks": {
+    "table_fg": "cache/phase16/masks_final/mask_table_fg.png",
+    "gold_movable": "cache/phase16/masks_final/mask_gold_movable.png",
+    "hand_back": "cache/phase16/masks_final/mask_hand_back.png",
+    "hand_front": "cache/phase16/masks_final/mask_hand_front.png"
+  },
+  "reach": {
+    "excess": 10.579654400286955,
+    "lean": 0.017036480515759993,
+    "shift_x": 0.0,
+    "max_reach": 155.81700000000004
+  }
+}

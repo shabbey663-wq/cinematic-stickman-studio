@@ -1,0 +1,89 @@
+{
+ "title": "The Vault Door Was Already Open",
+ "fps": 24,
+ "scenes": [
+  {
+   "id": "A",
+   "name": "Bank Exterior",
+   "duration": 4,
+   "location": "bank_exterior",
+   "time": "night",
+   "camera": "three_quarter",
+   "characters": [
+    {
+     "preset": "gentleman",
+     "x": 0.36,
+     "ground": 0.9,
+     "height": 720,
+     "action": "talk_gesture",
+     "flip": true,
+     "expression": "normal",
+     "mouth": "talk_open",
+     "look_x": 0.6
+    },
+    {
+     "preset": "businessman",
+     "x": 0.68,
+     "ground": 0.9,
+     "height": 700,
+     "action": "idle",
+     "expression": "normal",
+     "mouth": "closed",
+     "look_x": -0.5
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Bank Interior",
+   "duration": 4,
+   "location": "bank_interior",
+   "time": "indoor_warm",
+   "camera": "wide",
+   "characters": [
+    {
+     "preset": "gentleman",
+     "x": 0.38,
+     "ground": 0.94,
+     "height": 610,
+     "action": "walk",
+     "flip": true,
+     "expression": "normal",
+     "mouth": "closed"
+    },
+    {
+     "preset": "businessman",
+     "x": 0.64,
+     "ground": 0.94,
+     "height": 590,
+     "action": "walk",
+     "expression": "normal",
+     "mouth": "closed"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Bank Vault",
+   "duration": 5,
+   "location": "bank_vault",
+   "time": "indoor_warm",
+   "camera": "medium",
+   "characters": [
+    {
+     "preset": "gentleman",
+     "x": 0.4,
+     "ground": 0.92,
+     "height": 760,
+     "action": "reach",
+     "flip": false,
+     "prop": "gold_bar",
+     "expression": "normal",
+     "mouth": "toothy_grin",
+     "look_x": 0.9,
+     "look_y": 0.5
+    }
+   ]
+  }
+ ]
+}

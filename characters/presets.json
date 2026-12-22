@@ -1,0 +1,3 @@
+{"gentleman":{"costume":"gentleman_suit","hat":"top_hat","moustache":true,"prop":"lantern","prop_side":-1},
+ "businessman":{"costume":"navy_suit","hat":"suit_hair","prop":"briefcase","prop_side":1},
+ "planned":["police officer","bank manager","farmer","worker","doctor","scientist","soldier","prisoner","teacher","student","old man","woman","child","king","pirate","cowboy","railway worker","historical citizen"]}

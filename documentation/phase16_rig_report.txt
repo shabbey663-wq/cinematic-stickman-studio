@@ -1,0 +1,30 @@
+CINEMATIC STICKMAN STUDIO - PHASE 1.6 RIG CORRECTION
+No restart. No full video/animation started. Awaiting Zayn approval.
+
+REUSABLE ENGINE CHANGES (engine/character_v2.py)
+1 White elbow circles removed; shoulder cap/sleeve blends, cuff band at wrist.
+2 Fixed PROPORTIONS upper_arm .150H forearm .140H thigh .172H shin .168H.
+3 two_bone_ik() arms+legs, reach clamp; numeric test segment lengths exact 81.0/75.6 at H=540 for distant targets.
+4 solve_reach(): distant target adds body lean + reposition shift, no stretch.
+5 Shoe sole exactly ground_y, contact shadow under sole.
+6 Ankle locked into heel cup, trouser cuff band, both characters.
+7 gaze_target computes pupil look_x/look_y at interacted object.
+8 Environmental rim/key light on face, hat/hair, clothes, hands.
+9 torso_rotation + weight_shift (shoulder line, hip/head offset, planted foot).
+10 Grip: palm behind object + draw_grip_fingers() front layer; briefcase/lantern/gold.
+11 Businessman layered scalloped hair + strand highlights.
+12 Fixed proportions all poses/views; joints returned for animation.
+13 Changes in reusable rig/renderer, not one image.
+
+VAULT LAYERS (engine/composite_v2.py vault_layered)
+14 Movable gold separate layer, not baked in clean plate.
+15 Clean plate cache/phase16/vault_clean_plate.png (Blender 5.2.4 Cycles 720x1280 24 samples, MOVABLE_GOLD=0, 2m56s, 396 objects).
+16 Masks cache/phase16/masks_final/: table_fg, gold_movable, hand_back, hand_front + vault_layers.json.
+17 Layer order clean_bg -> hand_back -> gold -> hand_front fingers -> table_fg.
+
+DELIVERABLES previews/phase16/ v1 (bad) + v2 + final for interior, vault, exterior,
+gentleman+businessman turnaround and expression sheets. All sent to Send images here.
+Ratings final: vault 7/10, interior 7.5/10, exterior 7.5/10, turnaround 7/10, expressions 7.5/10.
+Flaws: vault upper arm partly hidden behind big head, fingers small; knees still visibly bent;
+profile head round; hair highlights slightly scratchy; vault ceiling/floor plain, shelves cropped;
+exterior trees lollipop, car cropped. Not Ricks Clips 100% quality.
